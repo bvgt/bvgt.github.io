@@ -41,19 +41,20 @@
 <body>
 <main>
 <h1>Tidy Bear – Privacy Policy</h1>
-<p class="date">Effective 22 November 2026</p>
-<p>Tidy Bear: Cozy Sort Puzzle (“Tidy Bear”) is a room-tidying puzzle game for Android made by Normalist (“we”). This policy explains what happens to your data when you use the app.</p>
+<p class="date">Effective 28 December 2026</p>
+<p>Tidy Bear is a room-tidying puzzle game for Android made by Normalist (“we”). This policy explains what happens to your data when you use the app.</p>
 
 <h2>In short</h2>
 <ul>
   <li>No account and no sign-in.</li>
-  <li>Your progress and settings stay on your device. We run no servers of our own and the app sends no usage statistics to us.</li>
+  <li>Your progress and settings stay on your device. We run no servers of our own.</li>
   <li>The app shows ads from Google AdMob. No ad ever interrupts a level. Google collects some data to show and measure those ads, as described below.</li>
+  <li>We use Google Analytics for Firebase to see how the game is played, for example which levels players win or leave. It never includes your name, email or any account. You can turn it off in Settings.</li>
   <li>There is one optional in-app purchase, “Remove ads”, handled by Google Play.</li>
 </ul>
 
 <h2>Data kept on your device</h2>
-<p>The app saves the level you have reached, your best stars for each level, your lives and when the next life refills, how many Fill Box and Return 3 helpers you have, the items you have collected in the Album, the level you are in the middle of (so you can continue later), your settings, whether you bought “Remove ads”, and when the last full-screen ad was shown (so ads stay spaced out). This data is stored in the app’s private storage on your device and is never sent to us. Uninstalling the app or clearing its data removes it. If Android backup is turned on, Android may include it in your device backup to your Google account, under Google’s terms.</p>
+<p>The app saves the level you have reached, your best stars and best time for each level, your lives and when the next life refills, how many Fill Box and Return 3 helpers you have, the items you have collected in the Album, the level you are in the middle of (so you can continue later), your settings, whether you bought “Remove ads”, when the last full-screen ad was shown (so ads stay spaced out), and when the app last asked Google Play to show its rating card. This data is stored in the app’s private storage on your device. The usage statistics described below are sent separately. Uninstalling the app or clearing its data removes it. If Android backup is turned on, Android may include it in your device backup to your Google account, under Google’s terms.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>The app has no banner ads. It shows optional rewarded ads, which play only when you choose to watch one: to open a locked tray slot or the third box, to get out of a full tray, to get a Fill Box or Return 3 helper, for one more life, or for a free helper after a win. After level 10 it may also show a full-screen ad when you tap Next level after a win, at most once every two wins and never within three minutes of the previous one. Ads are provided by Google’s Mobile Ads SDK, which automatically collects and shares with Google:</p>
@@ -67,15 +68,26 @@
 <p>You can reset or delete your advertising ID in your Android settings (Settings → Privacy → Ads, or Settings → Google → Ads, depending on the device). Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <p>Without an internet connection the app requests no ads and every level stays playable; helpers that come from ads are simply not offered until you are back online.</p>
 
+<h2>Usage statistics (Google Analytics for Firebase)</h2>
+<p>To learn which parts of the game work and where players get stuck, the app sends usage events to Google Analytics for Firebase:</p>
+<ul>
+  <li>game events: levels started, resumed, won, lost or left (with the level number, number of items, attempts, time, stars and helpers used), tutorial steps, helpers and lives received, Album groups completed, and rewarded and full-screen ads shown;</li>
+  <li>“Remove ads” purchases started, completed or restored, with the product name and price;</li>
+  <li>information Firebase adds on its own: an app instance ID (a random ID for this installation), the device model, Android and app versions, your country or region estimated from your IP address, and when the app was first opened and used;</li>
+  <li>on devices that allow it, the Android advertising ID, which links these statistics with the ad measurement described above.</li>
+</ul>
+<p>We look at these statistics in aggregate, in the Firebase and Google Analytics consoles. Google processes them for us, encrypts them in transit, keeps the event-level data for at most 14 months and handles them under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. In the European Economic Area, the United Kingdom and Switzerland, your consent choice above also applies to their use for advertising. To stop sending them, turn off Settings → Usage stats.</p>
+
 <h2>In-app purchase</h2>
-<p>“Remove ads” is a one-time purchase that removes the full-screen ads between levels; optional rewarded ads stay available. Payment is handled entirely by Google Play under Google’s terms; we never see your payment details. The app only stores on your device whether you have bought it, and checks your purchases with Google Play to restore it.</p>
+<p>“Remove ads” is a one-time purchase that removes the full-screen ads between levels; optional rewarded ads stay available. Payment is handled entirely by Google Play under Google’s terms; we never see your payment details. The app stores on your device whether you have bought it, checks your purchases with Google Play to restore it, and records the purchase in the usage statistics described above.</p>
 
 <h2>Permissions</h2>
-<p>All permissions come with Google’s Mobile Ads SDK, Google Play Billing and the libraries they use:</p>
+<p>All permissions come with Google’s Mobile Ads SDK, Google Analytics for Firebase, Google Play Billing and the libraries they use:</p>
 <ul>
   <li>Internet and network state – to load ads and check purchases.</li>
   <li>Advertising ID and ad services – for ad measurement, as described above.</li>
   <li>Billing – for the optional “Remove ads” purchase.</li>
+  <li>Install referrer – lets Google Analytics for Firebase know which store page or campaign led to the install.</li>
   <li>Wake lock and foreground service – for the SDK’s short background tasks.</li>
 </ul>
 
@@ -83,7 +95,7 @@
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
 
 <h2>Your choices and rights</h2>
-<p>We hold no account, contact or usage data about you. To remove the data on your device, uninstall the app or clear its data. For data collected by Google for ads, use the controls above or contact Google.</p>
+<p>We hold no account or contact data about you. Usage statistics are tied only to a random app instance ID, which we cannot link to you; turn off Settings → Usage stats to stop sending them, or uninstall the app to drop the ID. To remove the data on your device, uninstall the app or clear its data. For data collected by Google for ads, use the controls above or contact Google.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and its effective date.</p>
